@@ -1,0 +1,57 @@
+```
+Post-Incident Review - Platform Team
+March 26, 2026
+Attendees: Vikram (CTO), Deepa, Sanjay, Meghna
+
+Vikram: Let's keep this short. We had a 3-hour outage yesterday. 
+I want owners on every fix before this call ends.
+
+Deepa: The root cause was the load balancer config. Someone pushed 
+a change without going through review.
+
+Sanjay: That was automated deployment. Not manual.
+
+Vikram: Doesn't matter how it happened. We need a config review 
+process. Deepa can you own that?
+
+Deepa: I can document the process yes. But Sanjay should review it 
+since he owns the deployment pipeline.
+
+Vikram: Fine. Deepa writes it, Sanjay reviews it. Both done by 
+Thursday.
+
+Meghna: We also need better alerting. We didn't even know it was 
+down until a customer tweeted.
+
+Vikram: Meghna, set up proper uptime monitoring. PagerDuty or 
+whatever you prefer.
+
+Meghna: I'll use Datadog. I can have basic alerting live by tomorrow.
+
+Vikram: Good. Make it Wednesday to give yourself breathing room.
+
+Sanjay: The deployment pipeline also needs a rollback test. We 
+tried to rollback and it didn't work cleanly.
+
+Vikram: That's on you Sanjay. Rollback test by Friday.
+
+Deepa: Should we do a customer comms email? Acknowledge the outage?
+
+Vikram: Yes. Deepa write a customer apology email. Today if possible, 
+tomorrow morning latest.
+
+Meghna: What about the status page? It showed all-green during 
+the outage.
+
+Vikram: Sanjay fix the status page integration. That's a blocker. 
+By Wednesday.
+
+Vikram: Anything else? We're not leaving until everything has an owner.
+
+Deepa: I think that covers it.
+
+Vikram: Good. Everyone clear on their tasks? 
+
+All: Yes.
+
+Vikram: Then we're done.

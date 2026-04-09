@@ -1,0 +1,54 @@
+```
+Sprint Planning Meeting - Backend Team
+March 24, 2026
+Attendees: Neha (Manager), Rahul, Priya, Arjun, Sara
+
+Neha: Okay let's get started. We have a lot to cover today.
+
+Rahul: Before we start - the CI pipeline is still broken on staging. 
+Someone needs to fix that asap.
+
+Neha: Right. Rahul can you just handle that since you know the infra?
+
+Rahul: I mean I'm already on the auth bug... but yeah I can try to 
+do both. When do you need it?
+
+Neha: End of this week. Wednesday ideally.
+
+Arjun: Wait I actually know the CI issue, I fixed something similar 
+before. I can take that one.
+
+Neha: Okay fine. Arjun takes the CI fix, Wednesday.
+
+Neha: Next - the database schema. We need to add the new user_events 
+table before the feature launch.
+
+Rahul: Priya should do that. She designed the original schema.
+
+Priya: Yeah I can do it. But I need the API spec from Sara first.
+
+Sara: I'll get you the spec by tomorrow morning.
+
+Neha: Okay so Sara - API spec by tomorrow. Priya - schema update, 
+let's say Thursday since she needs Sara's input first.
+
+Arjun: What about the mobile crash on iOS? That's been sitting 
+for two weeks.
+
+Neha: Oh yeah that's critical. Dev is best for that right?
+
+Rahul: Dev isn't here today.
+
+Neha: Doesn't matter, assign it to Dev. iOS crash fix, Friday. 
+Someone message him after this call.
+
+Neha: Last thing - we decided in this meeting we are dropping 
+the v2 API completely. No more work on it. Rahul please update 
+the internal docs to reflect that.
+
+Rahul: Sure. When?
+
+Neha: Next Monday is fine.
+
+Neha: Anything else? No? Great, we're done.
+```

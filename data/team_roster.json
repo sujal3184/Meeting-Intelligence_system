@@ -1,0 +1,46 @@
+{
+  "team": [
+    {
+      "name": "Rahul",
+      "role": "Backend Engineer",
+      "skills": ["databases", "APIs", "Python", "DevOps"],
+      "current_task_count": 1,
+      "current_tasks": ["Fix authentication bug"]
+    },
+    {
+      "name": "Priya",
+      "role": "Backend Engineer",
+      "skills": ["databases", "schema design", "SQL", "migrations"],
+      "current_task_count": 0,
+      "current_tasks": []
+    },
+    {
+      "name": "Arjun",
+      "role": "Frontend Engineer",
+      "skills": ["React", "UI", "CSS", "mobile"],
+      "current_task_count": 2,
+      "current_tasks": ["Redesign dashboard", "Fix login page bug"]
+    },
+    {
+      "name": "Sara",
+      "role": "QA Engineer",
+      "skills": ["testing", "automation", "API testing", "documentation"],
+      "current_task_count": 1,
+      "current_tasks": ["Write test cases for payments"]
+    },
+    {
+      "name": "Dev",
+      "role": "Full Stack Engineer",
+      "skills": ["React", "Node.js", "APIs", "integrations", "payments"],
+      "current_task_count": 0,
+      "current_tasks": []
+    },
+    {
+      "name": "Neha",
+      "role": "Engineering Manager",
+      "skills": ["planning", "coordination", "architecture"],
+      "current_task_count": 0,
+      "current_tasks": []
+    }
+  ]
+}

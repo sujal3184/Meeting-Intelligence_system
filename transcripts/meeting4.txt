@@ -1,0 +1,22 @@
+Sprint Planning - Backend Team
+March 28, 2026
+Attendees: Neha (Manager), Rahul, Priya, Sara
+
+Neha: Okay let's assign everything for this sprint.
+
+Sara: I'll write the API specification document first.
+      Priya needs that before she can start the schema work.
+
+Neha: Right. So Sara does the API spec by tomorrow.
+      Priya — once Sara sends you that spec, update the
+      database schema. Let's say Thursday for that.
+
+Rahul: I can start the deployment pipeline fix now,
+       that doesn't depend on anything. Wednesday works.
+
+Neha: Also Priya — after the schema is done, Rahul
+      needs to run the migration scripts. So Rahul
+      that's blocked until Priya finishes.
+
+Rahul: Got it, I'll do the migration after Priya's schema.
+       Friday then.
